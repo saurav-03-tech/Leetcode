@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/saurav-03-tech/Leetcode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/saurav-03-tech/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/saurav-03-tech/Leetcode/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/saurav-03-tech/Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/saurav-03-tech/Leetcode/tree/master/0041-first-missing-positive) |
@@ -72,6 +73,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/saurav-03-tech/Leetcode/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/saurav-03-tech/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/saurav-03-tech/Leetcode/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/saurav-03-tech/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/saurav-03-tech/Leetcode/tree/master/0125-valid-palindrome) |
